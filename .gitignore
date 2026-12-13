@@ -1,0 +1,24 @@
+# Compiled binaries from the labs (rebuild from source; don't track)
+vuln
+vuln-arm
+*.o
+*.out
+a.out
+*.elf
+core
+core.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor / OS noise
+.DS_Store
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Keep READMEs/source/notes — everything else below stays tracked
